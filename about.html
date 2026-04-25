@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About indorevaa | Premium Dairy Brand</title>
+  <meta
+    name="description"
+    content="Learn about indorevaa, a premium dairy brand crafted for modern Indian homes with purity, freshness, elegant presentation, and a long-term dairy vision."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="brand" href="index.html" aria-label="indorevaa Home">
+          <span class="brand-mark">
+            <img src="indorevaa.jpeg" alt="indorevaa logo">
+          </span>
+          <span class="brand-copy">
+            <strong>indorevaa</strong>
+            <small>Fresh. Pure. Timeless.</small>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <a class="nav-cta" href="products.html">Shop Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="inner-hero reveal">
+        <div class="glass-card inner-hero-card">
+          <p class="eyebrow">About indorevaa</p>
+          <h1>A dairy brand designed to feel premium, trustworthy, and ready to grow.</h1>
+          <p class="section-lead">
+            indorevaa is built around a simple idea: dairy products for modern Indian homes
+            should feel pure, elegant, and dependable from the very first impression.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-grid reveal">
+        <article class="glass-card content-card">
+          <h2>Our Vision</h2>
+          <p>
+            We want indorevaa to become a premium dairy name associated with clean quality,
+            refined presentation, and familiar Indian goodness. The brand begins with ghee,
+            but the long-term vision includes a broader collection of everyday dairy essentials.
+          </p>
+        </article>
+
+        <article class="glass-card content-card">
+          <h2>What Makes Us Different</h2>
+          <p>
+            indorevaa focuses not only on product quality but also on the entire customer
+            experience. That means clear communication, elegant design, stronger trust signals,
+            and a more polished buying journey across every page of the site.
+          </p>
+        </article>
+      </section>
+
+      <section class="content-grid reveal">
+        <article class="glass-card content-card">
+          <h2>Brand Philosophy</h2>
+          <p>
+            Indian dairy products are part of everyday life, family traditions, and festive
+            rituals. Our philosophy is to respect that emotional connection while presenting
+            the brand in a way that feels premium, current, and memorable.
+          </p>
+        </article>
+
+        <article class="glass-card content-card">
+          <h2>Future Collection</h2>
+          <p>
+            Beyond signature ghee, indorevaa is structured to expand into paneer, makkhan,
+            flavored milk, and more. The website is now prepared to support that expansion
+            with multiple pages and stronger professional content.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal" id="contact">
+      <div class="footer-brand">
+        <h3>indorevaa</h3>
+        <p>Pure desi goodness for modern Indian homes, designed for trust, taste, and premium presentation.</p>
+      </div>
+
+      <div class="footer-block">
+        <h4>Contact</h4>
+        <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer">WhatsApp: +91 99999 99999</a>
+        <a href="mailto:hello@indorevaa.in">hello@indorevaa.in</a>
+        <a href="#">Instagram: @indorevaa</a>
+      </div>
+
+      <div class="footer-block">
+        <h4>Business Info</h4>
+        <p>123 Premium Market Road, Indore, Madhya Pradesh 452001</p>
+        <p>Shipping: Pan-India shipping coming soon</p>
+        <p>Returns: Dummy return and refund policy text for now</p>
+      </div>
+
+      <div class="footer-block footer-credit">
+        <h4>Promotion</h4>
+        <p>Sam's IT solution phone 9826905008</p>
+      </div>
+    </footer>
+  </div>
+
+  <a class="mobile-cta" href="https://wa.me/919999999999" target="_blank" rel="noreferrer">Order Now on WhatsApp</a>
+
+  <script>
+    const revealItems = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.18 });
+
+    revealItems.forEach((item) => observer.observe(item));
+  </script>
+</body>
+</html>

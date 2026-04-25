@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact indorevaa | Enquiries and Orders</title>
+  <meta
+    name="description"
+    content="Contact indorevaa for product enquiries, wholesale interest, delivery questions, and premium dairy orders."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="brand" href="index.html" aria-label="indorevaa Home">
+          <span class="brand-mark">
+            <img src="indorevaa.jpeg" alt="indorevaa logo">
+          </span>
+          <span class="brand-copy">
+            <strong>indorevaa</strong>
+            <small>Fresh. Pure. Timeless.</small>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <a class="nav-cta" href="https://wa.me/919999999999" target="_blank" rel="noreferrer">WhatsApp Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="inner-hero reveal">
+        <div class="glass-card inner-hero-card">
+          <p class="eyebrow">Contact indorevaa</p>
+          <h1>Talk to us for orders, wholesale enquiries, and dairy product details.</h1>
+          <p class="section-lead">
+            This page gives your website a more professional business presence by making
+            enquiry and order information easier to find.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-grid reveal">
+        <article class="glass-card content-card">
+          <h2>Order Support</h2>
+          <p>For direct orders, launch offers, and availability details, use our WhatsApp support line.</p>
+          <a class="primary-btn" href="https://wa.me/919999999999" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+        </article>
+
+        <article class="glass-card content-card">
+          <h2>Email Enquiries</h2>
+          <p>For product questions, collaborations, and business communication, reach us by email.</p>
+          <a class="ghost-btn" href="mailto:hello@indorevaa.in">hello@indorevaa.in</a>
+        </article>
+      </section>
+
+      <section class="content-grid reveal">
+        <article class="glass-card content-card">
+          <h2>Business Address</h2>
+          <p>123 Premium Market Road, Indore, Madhya Pradesh 452001</p>
+          <p>Use this placeholder address for now and replace it later with your actual office or warehouse address.</p>
+        </article>
+
+        <article class="glass-card content-card">
+          <h2>Customer Information</h2>
+          <p>Shipping: Pan-India shipping coming soon</p>
+          <p>Returns: Dummy return and refund policy text for now</p>
+          <p>Instagram: @indorevaa</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <div class="footer-brand">
+        <h3>indorevaa</h3>
+        <p>Pure desi goodness for modern Indian homes, designed for trust, taste, and premium presentation.</p>
+      </div>
+
+      <div class="footer-block">
+        <h4>Contact</h4>
+        <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer">WhatsApp: +91 99999 99999</a>
+        <a href="mailto:hello@indorevaa.in">hello@indorevaa.in</a>
+        <a href="#">Instagram: @indorevaa</a>
+      </div>
+
+      <div class="footer-block">
+        <h4>Business Info</h4>
+        <p>123 Premium Market Road, Indore, Madhya Pradesh 452001</p>
+        <p>Shipping: Pan-India shipping coming soon</p>
+        <p>Returns: Dummy return and refund policy text for now</p>
+      </div>
+
+      <div class="footer-block footer-credit">
+        <h4>Promotion</h4>
+        <p>Sam's IT solution phone 9826905008</p>
+      </div>
+    </footer>
+  </div>
+
+  <a class="mobile-cta" href="https://wa.me/919999999999" target="_blank" rel="noreferrer">Order Now on WhatsApp</a>
+
+  <script>
+    const revealItems = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.18 });
+
+    revealItems.forEach((item) => observer.observe(item));
+  </script>
+</body>
+</html>
